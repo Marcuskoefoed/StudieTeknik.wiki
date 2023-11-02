@@ -1,6 +1,6 @@
 # StudieTeknik
 
-### [Se målpinde](https://github.com/Marcuskoefoed/StudieTeknik/wiki/M%C3%A5lpinde)
+[Se målpinde](https://github.com/Marcuskoefoed/StudieTeknik/wiki/M%C3%A5lpinde)
 
 ### Markdown: [Tutorial](https://www.markdowntutorial.com)
 
