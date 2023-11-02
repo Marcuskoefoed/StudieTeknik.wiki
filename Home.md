@@ -4,7 +4,7 @@ Se [Målpinde](https://github.com/Marcuskoefoed/StudieTeknik/wiki/M%C3%A5lpinde)
 
 Markdown: [Tutorial](https://www.markdowntutorial.com)
 
-* [Italics and bold]
+* [Italics and bold](https://github.com/Marcuskoefoed/StudieTeknik/blob/main/Screenshot%202023-11-02%20095546.png?raw=true)
 * [Headers](https://github.com/Marcuskoefoed/StudieTeknik/blob/main/Screenshot%202023-11-02%20094102.png?raw=true)
 * [Links](https://github.com/Marcuskoefoed/StudieTeknik/blob/main/Screenshot%202023-11-02%20095546.png?raw=true)
 * [Images](https://github.com/Marcuskoefoed/StudieTeknik/blob/main/Screenshot%202023-11-02%20100535.png?raw=true)
