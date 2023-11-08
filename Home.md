@@ -29,6 +29,15 @@ Softwareudvikndlingsmodel
     * Testning
     * Driftsættelse
     * Vedligeholdelse
-  * V-Modellen er en softwaretestningsprocesmodel, der er relateret til vandfaldsmodellen. Den repræsenterer forholdet mellem hvert udviklingsfase og tilsvarende testfase. Navnet "V-Model" stammer fra den visuelle repræsentation af processen, der ligner en V
+den er valgt pga det er et internt projekt og vandfalder passer tik proccesen
+
+
+  * Agile arbejdsmodellen er en tilgang til projektledelse og softwareudvikling, der fokuserer på fleksibilitet, samarbejde og kundefokus. Den sigter mod 
+   at levere værdifulde resultater i mindre iterationer, hvilket gør det muligt at tilpasse sig ændringer hurtigt.
+
+der er en kunde og pga det så er dette en agile
+
   * Agile arbejdsmodellen er en tilgang til projektledelse og softwareudvikling, der fokuserer på fleksibilitet, samarbejde og kundefokus. Den sigter mod 
    at levere værdifulde resultater i mindre iterationer, hvilket gør det muligt at tilpasse sig ændringer hurtigt. 
+
+der er en kunde og pga det så er dette en agile
