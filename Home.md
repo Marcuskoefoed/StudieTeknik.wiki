@@ -13,3 +13,6 @@
 * [Paragrahps](https://github.com/Marcuskoefoed/StudieTeknik/blob/main/Screenshot%202023-11-02%20102328.png?raw=true)
 
 [My board](https://github.com/users/Marcuskoefoed/projects/1)
+
+* Øvelse 1
+  * Vores Firma udvikler custom software til kunden
