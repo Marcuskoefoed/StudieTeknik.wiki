@@ -17,27 +17,17 @@
 Softwareudvikndlingsmodel
 
 * Øvelse 1
-  * Vandfaldmodel
-  * V-Model
-  * Agile
+  * Vandfaldmodel / den er valgt pga det er et internt projekt og vandfalder passer tik proccesen
+  * Agile / der er en kunde og pga det så er dette en agile
+  * Agile 
 
 * Øvelse 2
-  * Vandfaldsmodellen er en lineær og sekventiel tilgang til projektledelse og softwareudvikling. Lad os se på de grundlæggende trin i vandfaldsmodellen:
-    * Kravsspecifikation
-    * Systemdesign
-    * Implementering
-    * Testning
-    * Driftsættelse
-    * Vedligeholdelse
-den er valgt pga det er et internt projekt og vandfalder passer tik proccesen
+  * Agile Lean er en kombination af Agile-metoder og Lean-principper for at optimere og strømline udviklingsprocessen yderligere. Begge tilgange deler fokus på effektivitet, reduktion af spild og hurtig tilpasning til ændringer.
 
 
-  * Agile arbejdsmodellen er en tilgang til projektledelse og softwareudvikling, der fokuserer på fleksibilitet, samarbejde og kundefokus. Den sigter mod 
-   at levere værdifulde resultater i mindre iterationer, hvilket gør det muligt at tilpasse sig ændringer hurtigt.
+  * Crystal-metoden, som er udviklet af Alistair Cockburn. Crystal er en familie af agile metoder, og der er flere "farver" eller varianter af Crystal-metoden, såsom Crystal Clear, Crystal Orange, Crystal Yellow osv.
 
-der er en kunde og pga det så er dette en agile
 
-  * Agile arbejdsmodellen er en tilgang til projektledelse og softwareudvikling, der fokuserer på fleksibilitet, samarbejde og kundefokus. Den sigter mod 
-   at levere værdifulde resultater i mindre iterationer, hvilket gør det muligt at tilpasse sig ændringer hurtigt. 
 
-der er en kunde og pga det så er dette en agile
+  * Ja der gør så som, scrum, kanban, xp, dsdm
+
