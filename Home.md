@@ -22,7 +22,13 @@ Softwareudvikndlingsmodel
   * Agile
 
 * Øvelse 2
-  * 
+  * Vandfaldsmodellen er en lineær og sekventiel tilgang til projektledelse og softwareudvikling. Lad os se på de grundlæggende trin i vandfaldsmodellen:
+    * Kravsspecifikation
+    * Systemdesign
+    * Implementering
+    * Testning
+    * Driftsættelse
+    * Vedligeholdelse
   *
-  *Agile arbejdsmodellen er en tilgang til projektledelse og softwareudvikling, der fokuserer på fleksibilitet, samarbejde og kundefokus. Den sigter mod 
+  * Agile arbejdsmodellen er en tilgang til projektledelse og softwareudvikling, der fokuserer på fleksibilitet, samarbejde og kundefokus. Den sigter mod 
    at levere værdifulde resultater i mindre iterationer, hvilket gør det muligt at tilpasse sig ændringer hurtigt. 
