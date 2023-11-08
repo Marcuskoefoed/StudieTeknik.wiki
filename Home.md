@@ -14,5 +14,11 @@
 
 [My board](https://github.com/users/Marcuskoefoed/projects/1)
 
+Softwareudvikndlingsmodel
+
 * Øvelse 1
-  * Vores Firma udvikler custom software til kunden
+  * Vandfaldmodel
+  * V-Model
+  * Agile
+
+* Øvelse 2
