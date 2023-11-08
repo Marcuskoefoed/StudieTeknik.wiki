@@ -22,3 +22,7 @@ Softwareudvikndlingsmodel
   * Agile
 
 * Øvelse 2
+  * 
+  *
+  *Agile arbejdsmodellen er en tilgang til projektledelse og softwareudvikling, der fokuserer på fleksibilitet, samarbejde og kundefokus. Den sigter mod 
+   at levere værdifulde resultater i mindre iterationer, hvilket gør det muligt at tilpasse sig ændringer hurtigt. 
