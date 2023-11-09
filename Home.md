@@ -31,3 +31,5 @@ Softwareudvikndlingsmodel
 
   * Ja der gør så som, scrum, kanban, xp, dsdm
 
+
+* [Vores hjemmesidder](https://www.figma.com/file/0AywRLwlSObvS4BtJBtkv8/BM-TechX---Website?type=design&node-id=112%3A3&mode=design&t=DiGBwiDSAwiRN7W4-1)
