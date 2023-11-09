@@ -33,3 +33,6 @@ Softwareudvikndlingsmodel
 
 
 * [Vores hjemmesidder](https://www.figma.com/file/aHpQhcV8qZclQMjHy9TlsZ/Untitled?type=design&mode=design&t=8KKhemEQW3kz3aeJ-1)
+
+https://github.com/Marcuskoefoed/StudieTeknik/blob/main/Diagram%202023-11-09%2010-11-52.png?raw=true
+* [use case](https://github.com/Marcuskoefoed/StudieTeknik/blob/main/Diagram%202023-11-09%2010-11-52.png?raw=true)
